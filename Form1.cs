@@ -158,7 +158,7 @@ namespace YebaniLocker
                 {
                     isUnlocked = true;
                     BlockInput(false);
-                    UnhookWindowsHookEx(_hookID);
+                    UnhookWindowsHookEx((int)_hookID);
                     DisableTaskMgr(false);
                     
                     foreach (var p in Process.GetProcessesByName("notepad")) p.Kill();
