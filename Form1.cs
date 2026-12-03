@@ -74,7 +74,7 @@ namespace YebaniLocker
             this.WindowState = FormWindowState.Maximized;
             this.TopMost = true;
             this.BackColor = Color.Black;
-            this.Cursor = Cursors.None;
+            this.Cursor = Cursors.Default;
             this.ShowInTaskbar = false;
 
             DisableTaskMgr(true);
