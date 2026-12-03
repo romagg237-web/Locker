@@ -45,7 +45,7 @@ namespace YebaniLocker
 
         private string correctPassword = "7879";
         private int attemptsLeft = 3;
-        private Timer timer;
+        private System.Windows.Forms.Timer timer;
         private System.Windows.Forms.Timer countdownTimer;
         private int timeLeft = 3600; // 1 час
         private TextBox txt;
@@ -188,7 +188,7 @@ namespace YebaniLocker
             };
             this.Controls.Add(btn);
 
-            timer = new Timer();
+            timer = new System.Windows.Forms.Timer();
             timer.Interval = 500;
             timer.Tick += (s, e) => {
                 if (!isUnlocked)
