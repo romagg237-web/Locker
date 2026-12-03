@@ -55,7 +55,7 @@ namespace YebaniLocker
 
         public Form1()
         {
-            InitializeComponent();
+    
             AutoStart.Install();
             SetupLocker();
             
